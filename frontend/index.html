@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Station 🔥</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero">
+        <h1>Weather Station</h1>
+        <p>Live Data Unleashed</p>
+    </div>
+    <div class="dashboard">
+        <div class="card temp-card">
+            <h3>Temperature</h3>
+            <div class="data-circle">
+                <span id="temp">--</span> °C
+            </div>
+        </div>
+        <div class="card humidity-card">
+            <h3>Humidity</h3>
+            <div class="data-circle">
+                <span id="humidity">--</span> %
+            </div>
+        </div>
+    </div>
+    <div class="chart-container">
+        <canvas id="weatherChart"></canvas>
+    </div>
+    <div class="action-buttons">
+        <button class="btn glow" onclick="visualizeDatabase()">🌌 View Data</button>
+        <button class="btn glow" onclick="exportDatabase()">💾 Export CSV</button>
+    </div>
+    <div id="dbTable" class="table-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
